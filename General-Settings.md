@@ -1,14 +1,18 @@
 Debian
 ======
+```
 Username: pi
 Password: raspberry
 Hostname: raspberrypi
+```
 
 ### Update
+```
 sudo apt-get update
 sudo apt-get dist-upgrade
 sudo rpi-update
 sudo apt-get autoremove
+```
 
 ### Change passwords
 ```shell
