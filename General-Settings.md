@@ -1,0 +1,69 @@
+Debian
+======
+Username: pi
+Password: raspberry
+Hostname: raspberrypi
+
+### Update
+sudo apt-get update
+sudo apt-get dist-upgrade
+sudo rpi-update
+sudo apt-get autoremove
+
+### Change passwords
+```shell
+sudo passwd root
+sudo passwd pi
+```
+
+### Edit rpi config
+```shell
+sudo nano /boot/config.txt
+```
+
+```
+#DVI Monitor Mode
+hdmi_drive=1
+disable_overscan=1
+
+#Cinch setting
+sdtv_mode=2
+sdtv_aspect=3
+disable_overscan=0
+overscan_left=10
+overscan_right=10
+overscan_top=0
+overscan_bottom=0
+
+#xbmc gpu setting
+gpu_mem=128
+
+#Overclocking Turbo
+arm_freq=1000
+core_freq=500
+sdram_freq=500
+over_voltage=6
+temp_limit=70
+```
+
+### Autostart
+```
+sudo nano /etc/rc.local
+```
+
+### Temperature/CPU speed
+```shell
+cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq
+700000
+
+cat /sys/class/thermal/thermal_zone0/temp
+55148
+```
+
+### Clear SD-Card under Windows
+```bash
+diskpart
+list disk
+select disk X
+clean
+```
