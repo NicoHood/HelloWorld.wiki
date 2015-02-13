@@ -55,6 +55,12 @@ temp_limit=70
 sudo nano /etc/rc.local
 ```
 
+###Show available versions
+```
+apt-cache policy <package name>
+apt-cache madison <package name>
+```
+
 ### Temperature/CPU speed
 ```shell
 cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq
