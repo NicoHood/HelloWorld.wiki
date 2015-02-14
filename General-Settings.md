@@ -66,6 +66,11 @@ apt-cache madison <package name>
 tar -xf filename.tar.xz
 ```
 
+###Remove dir
+```
+rm -r directory
+```
+
 ###Upgrade to Jessie
 ```
 sed -i 's/wheezy/jessie/' /etc/apt/sources.list
