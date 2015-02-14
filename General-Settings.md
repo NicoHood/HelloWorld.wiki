@@ -66,6 +66,13 @@ apt-cache madison <package name>
 tar -xf filename.tar.xz
 ```
 
+###Upgrade to Jessie
+```
+sed -i 's/wheezy/jessie/' /etc/apt/sources.list
+apt-get update
+apt-get dist-upgrade -y
+```
+
 ### Temperature/CPU speed
 ```shell
 cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq
