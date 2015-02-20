@@ -50,6 +50,14 @@ over_voltage=6
 temp_limit=70
 ```
 
+###Fix mouse lagg
+```
+sudo nano /boot/cmdline.txt
+
+#add:
+usbhid.mousepoll=0
+```
+
 ### Autostart
 ```
 sudo nano /etc/rc.local
