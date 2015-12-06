@@ -102,3 +102,8 @@ list disk
 select disk X
 clean
 ```
+
+### Play Audio test file
+```bash
+aplay /usr/share/sounds/alsa/Front_Center.wav
+```
