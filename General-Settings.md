@@ -107,3 +107,21 @@ clean
 ```bash
 aplay /usr/share/sounds/alsa/Front_Center.wav
 ```
+
+### Use the HW Serial
+```bash
+# HW Serial is enabled by default, open it with a tool on the host
+screen /dev/ttyUSB0 115200
+
+# To make the terminal fit to your screen you can use xterm
+sudo apt-get install xterm
+resize
+
+# Or manually resize the screen
+stty rows 50 cols 132
+
+# To add colors set the TERM variable
+# You can also put this into ~/.bashrc
+TERM=linux
+export TERM
+```
