@@ -125,3 +125,20 @@ stty rows 50 cols 132
 TERM=linux
 export TERM
 ```
+
+### Resize Filesystem
+
+```bash
+sudo fdisk /dev/mmcblk0
+p
+d
+2
+n
+p
+2
+enter
+enter
+w
+sudo reboot
+sudo resize2fs /dev/mmcblk0p2
+```
