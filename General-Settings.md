@@ -50,6 +50,16 @@ over_voltage=6
 temp_limit=70
 ```
 
+###Restart HDMI
+
+```
+tvservice -o
+tvservice -p
+fbset -depth 8
+fbset -depth 16
+xrefresh
+```
+
 ###Fix mouse lagg
 ```
 sudo nano /boot/cmdline.txt
